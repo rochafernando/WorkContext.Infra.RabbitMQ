@@ -1,0 +1,29 @@
+@startuml Enums
+!pragma useIntermediatePackages false
+namespace Messaging.RabbitMQ.Abstractions.Enums {
+    enum ExchangeType {
+        Direct
+        Fanout
+        Topic
+        Headers
+    }
+
+    enum QueueType {
+        Classic
+        Quorum
+    }
+
+    enum QueueMode {
+        
+        Default
+        Lazy        
+    }
+
+    enum BackoffStrategy{
+        Linear
+        Exponential
+    }
+}
+
+hide methods
+@enduml
