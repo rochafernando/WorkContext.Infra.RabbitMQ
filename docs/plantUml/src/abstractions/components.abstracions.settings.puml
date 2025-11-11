@@ -1,0 +1,20 @@
+@startuml Enums
+!pragma useIntermediatePackages false
+namespace Messaging.RabbitMQ.Abstractions.Settings {    
+interface  IConnectionSettings {
+    +string[] Servers
+    +string VirtualHost        
+    +string UserName
+    +string Password
+    
+  }
+
+interface IExchangeSettings {
+    +string Name
+    +string Type
+    +bool Durable
+    +bool AutoDelete
+    +IDictionary<string, object> Arguments
+}
+hide methods
+@enduml
