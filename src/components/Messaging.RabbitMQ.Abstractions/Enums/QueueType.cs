@@ -1,4 +1,4 @@
-﻿public enum QueueKind
+﻿public enum QueueType
 {
     Classic,
     Quorum

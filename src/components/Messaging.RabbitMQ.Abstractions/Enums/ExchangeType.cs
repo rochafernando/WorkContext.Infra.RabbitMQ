@@ -1,4 +1,4 @@
-﻿public enum ExchangeKind
+﻿public enum ExchangeType
 {
     Direct,
     Fanout,
