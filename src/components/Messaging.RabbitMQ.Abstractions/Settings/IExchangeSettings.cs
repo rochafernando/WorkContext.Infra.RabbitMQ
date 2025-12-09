@@ -1,4 +1,6 @@
-﻿namespace Messaging.RabbitMQ.Abstractions.Settings
+﻿using Messaging.RabbitMQ.Abstractions.Enums;
+
+namespace Messaging.RabbitMQ.Abstractions.Settings
 {
     /// /// <summary>
     /// Representa as configurações de uma exchange no RabbitMQ.
@@ -36,6 +38,6 @@
         /// </summary>
         bool AutoDelete { get; }
 
-        IDictionary<string, object> Arguments { get; }
+        IDictionary<string, object>? Arguments { get; }
     }
 }
