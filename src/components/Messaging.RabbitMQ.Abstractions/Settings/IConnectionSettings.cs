@@ -83,5 +83,11 @@
         /// Escopo: <b>Connection-Level</b><br/>
         /// </remarks>
         TimeSpan RetryDelay { get; }      // backoff base
+
+        /// <summary>
+        ///  Nome do provedor de mensageria que esta sendo utilizado.
+        /// </summary>
+
+        public string ProviderName { get; }
     }
 }
