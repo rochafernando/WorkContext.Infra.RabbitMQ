@@ -5,6 +5,16 @@ VisualStudioVersion = 17.14.36518.9
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Messaging.RabbitMQ.Abstractions", "components\Messaging.RabbitMQ.Abstractions\Messaging.RabbitMQ.Abstractions.csproj", "{F3666E1B-DF01-4A48-BC85-AFBE042E3EC6}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "components", "components", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Examples", "Examples", "{5C945C85-4860-4635-B9EC-FDF1ADDBFB1B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{8FB71EAA-17C8-41D5-9958-6142434633A8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Messaging.RabbitMQ", "components\Messaging.RabbitMQ\Messaging.RabbitMQ.csproj", "{27FD1A77-9B20-4F02-9952-8A49B6D69934}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Messaging.Rabbit.ConsoleToTest", "examples\Messaging.Rabbit.ConsoleToTest\Messaging.Rabbit.ConsoleToTest.csproj", "{1AC66387-ACAD-4FF6-ADCC-5314C2D7BC5E}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,9 +25,22 @@ Global
 		{F3666E1B-DF01-4A48-BC85-AFBE042E3EC6}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F3666E1B-DF01-4A48-BC85-AFBE042E3EC6}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{F3666E1B-DF01-4A48-BC85-AFBE042E3EC6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{27FD1A77-9B20-4F02-9952-8A49B6D69934}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{27FD1A77-9B20-4F02-9952-8A49B6D69934}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{27FD1A77-9B20-4F02-9952-8A49B6D69934}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{27FD1A77-9B20-4F02-9952-8A49B6D69934}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1AC66387-ACAD-4FF6-ADCC-5314C2D7BC5E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1AC66387-ACAD-4FF6-ADCC-5314C2D7BC5E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1AC66387-ACAD-4FF6-ADCC-5314C2D7BC5E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1AC66387-ACAD-4FF6-ADCC-5314C2D7BC5E}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{F3666E1B-DF01-4A48-BC85-AFBE042E3EC6} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{27FD1A77-9B20-4F02-9952-8A49B6D69934} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{1AC66387-ACAD-4FF6-ADCC-5314C2D7BC5E} = {5C945C85-4860-4635-B9EC-FDF1ADDBFB1B}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {D9B63870-76B3-4A01-82FC-05D0DDB339F8}

@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Messaging.Rabbit.ConsoleToTest": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
