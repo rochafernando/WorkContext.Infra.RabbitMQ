@@ -9,13 +9,13 @@ namespace Messaging.RabbitMQ.Serialization
         public override byte[] Serialize<T>(T message)
         {
             using var ms = new MemoryStream();
-            ProtoBuf.Serializer.Serialize(ms, message);
+            Serializer.Serialize(ms, message);
             return ms.ToArray();
         }
         public override T Deserialize<T>(ReadOnlySpan<byte> body)
         {
             using var ms = new MemoryStream(body.ToArray());
-            return ProtoBuf.Serializer.Deserialize<T>(ms);
+            return Serializer.Deserialize<T>(ms);
         }
     }
 }
