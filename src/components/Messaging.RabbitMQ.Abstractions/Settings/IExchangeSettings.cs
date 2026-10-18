@@ -2,9 +2,9 @@
 
 namespace Messaging.RabbitMQ.Abstractions.Settings
 {
-    /// /// <summary>
+    /// <summary>
     /// Representa as configurações de uma exchange no RabbitMQ.
-    // </summary>
+    /// </summary>
     /// <remarks>
     /// Esta interface define as propriedades necessárias para configurar uma exchange incluindo seu nome,
     /// tipo, durabilidade, comportamento de exclusão automática e quaisquer argumentos adicionais. Implementações desta interface são
