@@ -4,7 +4,9 @@
       "commandName": "Project"
     },
     "Container (Dockerfile)": {
-      "commandName": "Docker"
+      "commandName": "Docker",
+      "DockerfileRunArguments": "--network local-network"
+
     }
   }
 }
